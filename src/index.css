@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* add in index.css */
+
+.input {
+    @apply w-full p-3 my-2 bg-black/60 border border-gray-700 rounded-lg outline-none focus:border-blue-500;
+}
