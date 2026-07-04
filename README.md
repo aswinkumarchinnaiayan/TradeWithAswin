@@ -2,13 +2,11 @@
 
 A modern trading enquiry landing page built with React + Vite.
 
----
 
 ## 🌐 Live Demo
 
 **Website:** https://trade-with-aswin.vercel.app
 
----
 
 ## 📂 GitHub Repository
 
